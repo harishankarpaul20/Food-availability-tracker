@@ -1,0 +1,46 @@
+import { WastageRecord } from '../types';
+
+export const INITIAL_WASTAGE: WastageRecord[] = [
+  {
+    id: 'waste-001',
+    foodId: 'food-steamed-idli',
+    foodName: 'Steamed Idli Sambar Platter',
+    categoryName: 'Breakfast',
+    quantity: 2,
+    costPerPortion: 60,
+    totalCost: 120,
+    reason: 'OVERPREPARED',
+    notes: 'Breakfast service closed at 11:30 AM; 2 unsold portions.',
+    reportedBy: 'Chef Sunita Rao',
+    date: '2026-08-30',
+    createdAt: '2026-08-30T11:45:00Z',
+  },
+  {
+    id: 'waste-002',
+    foodId: 'food-fresh-orange-juice',
+    foodName: 'Cold Pressed Valencia Orange Juice',
+    categoryName: 'Beverages',
+    quantity: 2,
+    costPerPortion: 70,
+    totalCost: 140,
+    reason: 'EXPIRED',
+    notes: 'Freshly extracted batch exceeded 4-hour shelf life protocol.',
+    reportedBy: 'Chef Rajesh Sharma',
+    date: '2026-08-29',
+    createdAt: '2026-08-29T16:00:00Z',
+  },
+  {
+    id: 'waste-003',
+    foodId: 'food-grand-veg-thali',
+    foodName: 'Grand Maharaja Royal Veg Thali',
+    categoryName: 'Indian',
+    quantity: 1,
+    costPerPortion: 180,
+    totalCost: 180,
+    reason: 'CUSTOMER_CANCELLATION',
+    notes: 'Guest checked out before room service arrival.',
+    reportedBy: 'Chef Manish Bisht',
+    date: '2026-08-28',
+    createdAt: '2026-08-28T14:30:00Z',
+  }
+];

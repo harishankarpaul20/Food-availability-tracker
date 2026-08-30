@@ -1,0 +1,57 @@
+import { AppNotification } from '../types';
+
+export const INITIAL_NOTIFICATIONS: AppNotification[] = [
+  {
+    id: 'notif-001',
+    userId: 'user-guest-205',
+    type: 'ORDER_STATUS',
+    title: 'Order Delivered!',
+    message: 'Your Order #ORD-2026-00835 has been delivered to Room 205. Enjoy your meal!',
+    orderId: 'ORD-2026-00835',
+    link: '/guest/orders/ORD-2026-00835',
+    read: true,
+    createdAt: '2026-08-30T13:46:00Z',
+  },
+  {
+    id: 'notif-002',
+    targetRole: 'KITCHEN_STAFF',
+    type: 'KITCHEN_ALERT',
+    title: 'New Order Received',
+    message: 'New Order #ORD-2026-00839 received for Room 301. 3 items pending acceptance.',
+    orderId: 'ORD-2026-00839',
+    link: '/kitchen/orders',
+    read: false,
+    createdAt: '2026-08-30T18:05:00Z',
+  },
+  {
+    id: 'notif-003',
+    userId: 'user-guest-205',
+    type: 'FOOD_AVAILABLE',
+    title: 'Item Restocked!',
+    message: 'Fresh batch of Dum Hyderabadi Chicken Biryani is now available! Order before portions run out.',
+    foodId: 'food-hyderabadi-chicken-biryani',
+    link: '/guest/menu/food-hyderabadi-chicken-biryani',
+    read: false,
+    createdAt: '2026-08-30T17:30:00Z',
+  },
+  {
+    id: 'notif-004',
+    targetRole: 'KITCHEN_STAFF',
+    type: 'LOW_STOCK',
+    title: 'Low Stock Alert',
+    message: 'Royal Paneer Butter Masala has only 3 portions remaining. Prepare new batch if required.',
+    foodId: 'food-paneer-butter-masala',
+    link: '/kitchen/availability',
+    read: false,
+    createdAt: '2026-08-30T17:45:00Z',
+  },
+  {
+    id: 'notif-005',
+    type: 'PROMOTION',
+    title: 'Chef Special Evening Offer',
+    message: 'Use code DINNER10 for flat 10% OFF on all Indian Curries and Tandoori platters.',
+    link: '/guest/menu',
+    read: false,
+    createdAt: '2026-08-30T16:00:00Z',
+  }
+];

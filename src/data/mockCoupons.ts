@@ -1,0 +1,50 @@
+import { Coupon } from '../types';
+
+export const INITIAL_COUPONS: Coupon[] = [
+  {
+    id: 'coup-dinner10',
+    code: 'DINNER10',
+    description: 'Get 10% OFF on all room dining orders above ₹500.',
+    discountType: 'PERCENTAGE',
+    discountValue: 10,
+    minimumOrderAmount: 500,
+    maxDiscountAmount: 200,
+    validUntil: '2026-12-31T23:59:59Z',
+    usageCount: 142,
+    isActive: true,
+  },
+  {
+    id: 'coup-welcome50',
+    code: 'WELCOME50',
+    description: 'Flat ₹50 OFF on your first room service order.',
+    discountType: 'FIXED_AMOUNT',
+    discountValue: 50,
+    minimumOrderAmount: 300,
+    validUntil: '2026-12-31T23:59:59Z',
+    usageCount: 88,
+    isActive: true,
+  },
+  {
+    id: 'coup-luxury20',
+    code: 'LUXURY20',
+    description: 'Special 20% OFF for Executive and Presidential suites above ₹1000.',
+    discountType: 'PERCENTAGE',
+    discountValue: 20,
+    minimumOrderAmount: 1000,
+    maxDiscountAmount: 500,
+    validUntil: '2026-12-31T23:59:59Z',
+    usageCount: 35,
+    isActive: true,
+  },
+  {
+    id: 'coup-dessert100',
+    code: 'SWEETTREAT',
+    description: 'Flat ₹100 OFF on orders above ₹800 including desserts.',
+    discountType: 'FIXED_AMOUNT',
+    discountValue: 100,
+    minimumOrderAmount: 800,
+    validUntil: '2026-12-31T23:59:59Z',
+    usageCount: 52,
+    isActive: true,
+  }
+];
